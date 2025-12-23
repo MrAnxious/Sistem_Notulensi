@@ -1,0 +1,18 @@
+DATA LOGIN
+
+==========================
+       ADMIN
+USERNAME : admin (CRUD)
+PASSWORD : admin123
+==========================
+       USER
+USERNAME : user (READ JADWAL)
+PASSWORD : user123
+==========================
+       KEPALA
+USERNAME : kepala (READ JADWAL)
+PASSWORD : kepala123
+==========================
+
+misal kalau ada rapat kepala kantor dihubungi dulu
+misal kalau ada rapat kepentingan nanti ada status tingkat rendah sedang
